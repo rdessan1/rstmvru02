@@ -1,0 +1,110 @@
+<!-- Yo'riqnoma: GitHub Pages'da saytni joylashtirish bosqichlari -->
+<!--
+1. Ushbu kodni kompyuteringizga 'index.html' nomi bilan saqlang.
+2. GitHub akkauntingizga kiring va yangi repository oching (masalan, 'biznes-sayt').
+3. Repository ichida 'Add file → Upload files' tugmasini bosing.
+4. 'index.html' faylni yuklang va 'Commit changes' tugmasini bosing.
+5. Repository sahifasida 'Settings' bo'limiga o'ting.
+6. Chap menyudan 'Pages' bo'limini tanlang.
+7. 'Source' bo'limida 'main' branch va '/ (root)' variantlarini tanlang, so'ng 'Save' bosing.
+8. Bir necha daqiqa kuting, sizga https://username.github.io/biznes-sayt/ kabi manzil beriladi.
+9. Shu manzil orqali saytingizga kirishingiz mumkin.
+-->
+
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Biznes Sayt</title>
+  <meta name="description" content="Biznes mavzusida zamonaviy HTML sayt">
+  <style>
+    body{margin:0;font-family:Arial, sans-serif;color:#333;line-height:1.6}
+    header{background:#222;color:#fff;padding:1rem 0}
+    .container{max-width:1100px;margin:auto;padding:0 20px}
+    nav{display:flex;justify-content:space-between;align-items:center}
+    nav a{color:#fff;margin:0 10px;text-decoration:none}
+    nav a:hover{text-decoration:underline}
+    .hero{background:url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1950&q=80') no-repeat center center/cover;height:80vh;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff}
+    .hero h1{font-size:3rem;margin-bottom:1rem}
+    .hero p{font-size:1.2rem;margin-bottom:1.5rem}
+    .btn{background:#ff7f50;color:#fff;padding:0.7rem 1.5rem;border:none;border-radius:5px;cursor:pointer;font-size:1rem;text-decoration:none}
+    .btn:hover{background:#e66f42}
+    .features{padding:3rem 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.5rem}
+    .feature{background:#f4f4f4;padding:1.5rem;border-radius:8px;text-align:center}
+    .feature img{width:60px;margin-bottom:1rem}
+    .contact{padding:3rem 0;background:#fafafa}
+    form{max-width:600px;margin:auto;display:flex;flex-direction:column}
+    input,textarea{padding:0.7rem;margin-bottom:1rem;border:1px solid #ccc;border-radius:5px}
+    button{background:#222;color:#fff;padding:0.7rem;border:none;border-radius:5px;cursor:pointer}
+    button:hover{background:#444}
+    footer{background:#222;color:#fff;text-align:center;padding:1rem 0;margin-top:2rem}
+    .social a{color:#fff;margin:0 10px;font-size:1.2rem;text-decoration:none}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div><strong>BiznesSayt</strong></div>
+        <div>
+          <a href="#home">Bosh sahifa</a>
+          <a href="#features">Xususiyatlar</a>
+          <a href="#contact">Aloqa</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="home">
+    <div>
+      <h1>Biznesingizni yangi bosqichga olib chiqing</h1>
+      <p>Biznes uchun zamonaviy yechimlar va xizmatlar</p>
+      <a href="#contact" class="btn">Boshlash</a>
+    </div>
+  </section>
+
+  <section class="container features" id="features">
+    <div class="feature">
+      <img src="https://img.icons8.com/ios-filled/100/briefcase.png" alt="Xizmatlar">
+      <h3>Professional xizmatlar</h3>
+      <p>Biznesingizni rivojlantirish uchun mutaxassislar jamoasi.</p>
+    </div>
+    <div class="feature">
+      <img src="https://img.icons8.com/ios-filled/100/increase.png" alt="O‘sish">
+      <h3>O‘sish strategiyalari</h3>
+      <p>Daromadingizni oshirish va bozorni kengaytirish usullari.</p>
+    </div>
+    <div class="feature">
+      <img src="https://img.icons8.com/ios-filled/100/handshake.png" alt="Hamkorlik">
+      <h3>Hamkorlik</h3>
+      <p>Uzoq muddatli hamkorlik va barqaror natijalar.</p>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="container">
+      <h2>Biz bilan bog‘laning</h2>
+      <form>
+        <input type="text" placeholder="Ismingiz" required>
+        <input type="email" placeholder="Email" required>
+        <textarea placeholder="Xabaringiz" rows="5" required></textarea>
+        <button type="submit">Yuborish</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>© <span id="year"></span> BiznesSayt. Barcha huquqlar himoyalangan.</p>
+    <div class="social">
+      <a href="#">Facebook</a>
+      <a href="#">Instagram</a>
+      <a href="#">LinkedIn</a>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
